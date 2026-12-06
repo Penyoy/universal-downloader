@@ -44,7 +44,7 @@
         <item name="cornerSize">14dp</item>
     </style>
 
-    <style name="Text.UniDown.Label">
+    <style name="Text.UniDown.Label" parent="">
         <item name="android:textSize">11sp</item>
         <item name="android:textColor">@color/text_secondary</item>
         <item name="android:letterSpacing">0.12</item>
@@ -52,20 +52,20 @@
         <item name="android:fontFamily">sans-serif-medium</item>
     </style>
 
-    <style name="Text.UniDown.Title">
+    <style name="Text.UniDown.Title" parent="">
         <item name="android:textSize">24sp</item>
         <item name="android:textColor">@color/text_primary</item>
         <item name="android:fontFamily">sans-serif-medium</item>
         <item name="android:letterSpacing">-0.01</item>
     </style>
 
-    <style name="Text.UniDown.CardTitle">
+    <style name="Text.UniDown.CardTitle" parent="">
         <item name="android:textSize">17sp</item>
         <item name="android:textColor">@color/text_primary</item>
         <item name="android:fontFamily">sans-serif-medium</item>
     </style>
 
-    <style name="Text.UniDown.Body">
+    <style name="Text.UniDown.Body" parent="">
         <item name="android:textSize">13sp</item>
         <item name="android:textColor">@color/text_secondary</item>
         <item name="android:lineSpacingExtra">3dp</item>
