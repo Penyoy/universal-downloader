@@ -53,7 +53,7 @@ class AboutFragment : Fragment() {
                     b.updateSpinner.isVisible = updating
                     b.ivUpdate.isVisible = !updating
                     b.tvUpdateLabel.setText(
-                        if (updating) R.string.engine_updating else R.string.engine_update
+                        if (updating) R.string.engine_updating_long else R.string.engine_update
                     )
                     b.btnUpdateEngine.isEnabled = !updating
                     b.btnUpdateEngine.alpha = if (updating) 0.7f else 1f

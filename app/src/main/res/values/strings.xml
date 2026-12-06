@@ -112,7 +112,7 @@
     <string name="engine_version_unknown">Bawaan</string>
     <string name="engine_desc">Didukung yt-dlp, FFmpeg, dan Python yang berjalan sepenuhnya di perangkat. Perbarui mesin bila ada situs yang berubah.</string>
     <string name="engine_update">Perbarui Mesin</string>
-    <string name="engine_updating">Memperbarui mesin…</string>
+    <string name="engine_updating_long">Memperbarui mesin…</string>
     <string name="engine_updated">Mesin diperbarui: %1$s</string>
     <string name="engine_up_to_date">Mesin sudah terbaru</string>
     <string name="engine_update_failed">Gagal memperbarui mesin: %1$s</string>
