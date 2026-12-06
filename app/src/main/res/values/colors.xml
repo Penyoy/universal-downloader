@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#E8ECF2</color>
+    <color name="bg_deep">#E1E6EE</color>
+    <color name="surface">#EDF1F7</color>
+    <color name="surface_light">#F4F7FB</color>
+    <color name="text_primary">#2B3240</color>
+    <color name="text_secondary">#7C879B</color>
+    <color name="text_muted">#9AA4B5</color>
+    <color name="accent">#5C6FF0</color>
+    <color name="accent_dark">#4356D9</color>
+    <color name="accent_light">#7C8CFF</color>
+    <color name="accent_soft">#E3E8FF</color>
+    <color name="success">#45A57C</color>
+    <color name="success_soft">#E0F2E9</color>
+    <color name="success_text">#2F7D5E</color>
+    <color name="danger">#E06565</color>
+    <color name="danger_soft">#FBE7E7</color>
+    <color name="danger_text">#B34B4B</color>
+    <color name="warning">#D99A3D</color>
+    <color name="warning_soft">#F7EEDC</color>
+    <color name="warning_text">#A9762C</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+    <color name="youtube">#FF4E45</color>
+    <color name="tiktok">#1A1A1A</color>
+    <color name="instagram">#E1306C</color>
+    <color name="track">#DCE3ED</color>
+    <color name="ripple">#335C6FF0</color>
+    <color name="ic_launcher_background">#5C6FF0</color>
+</resources>

@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">UniDown</string>
+    <string name="app_tagline">Downloader video &amp; musik</string>
+    <string name="nav_download">Unduh</string>
+    <string name="nav_recent">Riwayat</string>
+    <string name="nav_about">Tentang</string>
+
+    <string name="greeting">HALO!</string>
+    <string name="header_title">Mau unduh apa hari ini?</string>
+    <string name="header_subtitle">Simpan video dan musik favoritmu dalam satu tempat.</string>
+
+    <string name="engine_ready">Siap</string>
+    <string name="engine_preparing">Menyiapkan…</string>
+    <string name="engine_updating">Update…</string>
+    <string name="engine_error">Gagal</string>
+    <string name="engine_retry">Mesin gagal disiapkan. Ketuk untuk mencoba lagi.</string>
+    <string name="engine_ready_toast">Mesin siap dipakai</string>
+    <string name="engine_preparing_toast">Mesin masih disiapkan, tunggu sebentar…</string>
+
+    <string name="section_link">TEMPEL TAUTAN</string>
+    <string name="url_hint">Tempel tautan YouTube, TikTok, atau Instagram</string>
+    <string name="url_helper">Mendukung tautan video, Shorts, Reels, dan TikTok.</string>
+    <string name="paste">Tempel</string>
+    <string name="paste_empty">Clipboard kosong</string>
+    <string name="paste_invalid">Clipboard tidak berisi tautan</string>
+    <string name="link_invalid">Tautan tidak valid</string>
+    <string name="link_unsupported">Saat ini hanya mendukung tautan YouTube, TikTok, dan Instagram</string>
+    <string name="offline">Tidak ada koneksi internet</string>
+
+    <string name="section_format">FORMAT</string>
+    <string name="mode_video">Video</string>
+    <string name="mode_audio">Audio</string>
+    <string name="quality">Kualitas</string>
+    <string name="quality_best">Terbaik</string>
+    <string name="quality_1080">1080p</string>
+    <string name="quality_720">720p</string>
+    <string name="quality_480">480p</string>
+    <string name="audio_mp3">MP3</string>
+    <string name="audio_m4a">M4A</string>
+    <string name="hint_video">MP4 • pilih kualitas sesuai kebutuhan</string>
+    <string name="hint_audio_mp3">MP3 • kualitas terbaik</string>
+    <string name="hint_audio_m4a">M4A • audio AAC</string>
+    <string name="format_value_video">MP4 • %1$s</string>
+    <string name="format_value_audio">%1$s • audio</string>
+    <string name="format_video_default">MP4 • Terbaik</string>
+    <string name="format_audio_default">MP3 • audio</string>
+    <string name="percent_default">0%</string>
+
+    <string name="download_now">Unduh Sekarang</string>
+    <string name="preparing_engine">Menyiapkan mesin…</string>
+    <string name="analyzing">Menganalisis…</string>
+    <string name="downloading">Mengunduh…</string>
+    <string name="processing">Memproses…</string>
+    <string name="retry">Coba Lagi</string>
+    <string name="cancel">Batal</string>
+
+    <string name="status_preparing">Menyiapkan mesin unduh…</string>
+    <string name="status_analyzing">Menganalisis tautan…</string>
+    <string name="status_downloading">Mengunduh media…</string>
+    <string name="status_processing">Memproses file…</string>
+    <string name="status_saving">Menyimpan ke folder Downloads…</string>
+    <string name="status_completed">Unduhan selesai</string>
+    <string name="status_canceled">Unduhan dibatalkan</string>
+    <string name="status_failed">Unduhan gagal</string>
+    <string name="downloaded_percent">%1$d%%</string>
+    <string name="eta">ETA %1$s</string>
+    <string name="eta_unknown">menghitung…</string>
+    <string name="saved_to">Tersimpan di %1$s</string>
+    <string name="open_file">Buka</string>
+    <string name="share_file">Bagikan</string>
+    <string name="view_recent">Lihat Riwayat</string>
+    <string name="preview_unknown">Media</string>
+    <string name="preview_meta">%1$s • %2$s • %3$s</string>
+
+    <string name="disclaimer">Gunakan dengan bijak. Unduh hanya konten yang Anda berhak akses dan hormati hak cipta.</string>
+
+    <string name="recent_title">Riwayat</string>
+    <string name="recent_subtitle">Unduhan yang tersimpan di perangkat</string>
+    <string name="recent_empty_title">Belum ada unduhan</string>
+    <string name="recent_empty_desc">Video dan audio yang selesai diunduh akan muncul di sini.</string>
+    <string name="recent_start">Mulai Unduh</string>
+    <string name="recent_clear">Hapus semua</string>
+    <string name="recent_storage">%1$d item • %2$s</string>
+    <string name="delete_title">Hapus unduhan?</string>
+    <string name="delete_message">File “%1$s” akan dihapus dari perangkat.</string>
+    <string name="delete_all_title">Hapus semua riwayat?</string>
+    <string name="delete_all_message">Semua file yang diunduh lewat UniDown juga akan dihapus.</string>
+    <string name="yes_delete">Hapus</string>
+    <string name="cancel_dialog">Batal</string>
+    <string name="file_missing">File tidak ditemukan</string>
+    <string name="no_app">Tidak ada aplikasi untuk membuka file ini</string>
+    <string name="share_error">Gagal membagikan file</string>
+    <string name="deleted">Terhapus</string>
+    <string name="media_video">Video</string>
+    <string name="media_audio">Audio</string>
+
+    <string name="about_title">Tentang</string>
+    <string name="about_version">Versi %1$s</string>
+    <string name="about_desc">Downloader ringan untuk menyimpan video dan musik dari YouTube, TikTok, dan Instagram. Tanpa iklan, tanpa akun, dan semua proses berjalan di perangkatmu.</string>
+    <string name="about_features_title">Yang bisa UniDown lakukan</string>
+    <string name="feature_platforms_title">Tiga platform populer</string>
+    <string name="feature_platforms_desc">YouTube, TikTok, dan Instagram dalam satu aplikasi.</string>
+    <string name="feature_video_title">Video &amp; audio</string>
+    <string name="feature_video_desc">Unduh video MP4 atau ekstrak audio MP3/M4A.</string>
+    <string name="feature_quality_title">Pilih kualitas</string>
+    <string name="feature_quality_desc">Dari 480p sampai kualitas terbaik yang tersedia.</string>
+    <string name="feature_history_title">Riwayat rapi</string>
+    <string name="feature_history_desc">Buka, bagikan, atau hapus unduhan langsung dari aplikasi.</string>
+    <string name="engine_section">MESIN UNDUH</string>
+    <string name="engine_name">yt-dlp</string>
+    <string name="engine_version_unknown">Bawaan</string>
+    <string name="engine_desc">Didukung yt-dlp, FFmpeg, dan Python yang berjalan sepenuhnya di perangkat. Perbarui mesin bila ada situs yang berubah.</string>
+    <string name="engine_update">Perbarui Mesin</string>
+    <string name="engine_updating">Memperbarui mesin…</string>
+    <string name="engine_updated">Mesin diperbarui: %1$s</string>
+    <string name="engine_up_to_date">Mesin sudah terbaru</string>
+    <string name="engine_update_failed">Gagal memperbarui mesin: %1$s</string>
+    <string name="engine_update_blocked">Selesaikan unduhan yang sedang berjalan dulu</string>
+    <string name="platforms_title">Platform didukung</string>
+    <string name="legal_title">Catatan &amp; legal</string>
+    <string name="legal_text">UniDown tidak berafiliasi dengan YouTube, TikTok, atau Instagram. Aplikasi ini tidak menyimpan konten apa pun di server. Unduh hanya konten yang kamu berhak akses dan patuhi ketentuan layanan masing-masing platform.</string>
+    <string name="credits_title">Kredit</string>
+    <string name="credits_text">Dibangun dengan yt-dlp, youtubedl-android, FFmpeg, AndroidX, Material Components, dan Glide.</string>
+    <string name="made_with">Dibuat untuk Android 7+</string>
+    <string name="github">Kode sumber di GitHub</string>
+    <string name="github_url" translatable="false">https://github.com/Penyoy/universal-downloader</string>
+
+    <string name="notification_channel_name">Unduhan</string>
+    <string name="notification_channel_desc">Progres unduhan UniDown</string>
+    <string name="notification_preparing">Menyiapkan mesin unduh</string>
+    <string name="notification_downloading">Mengunduh media</string>
+    <string name="notification_completed">Unduhan selesai</string>
+    <string name="notification_completed_text">%1$s tersimpan di Downloads</string>
+    <string name="notification_failed">Unduhan gagal</string>
+    <string name="notification_cancel">Batal</string>
+
+    <string name="error_generic">Terjadi kesalahan. Coba lagi.</string>
+    <string name="error_engine">Mesin unduh belum siap. Buka aplikasi lagi atau perbarui mesin di menu Tentang.</string>
+    <string name="error_no_file">File hasil unduhan tidak ditemukan.</string>
+    <string name="error_storage">Penyimpanan tidak cukup atau folder tidak dapat diakses.</string>
+    <string name="error_sign_in">Konten ini memerlukan login. UniDown belum mendukung cookies, coba konten lain.</string>
+    <string name="error_unavailable">Video tidak tersedia, privat, atau sudah dihapus.</string>
+    <string name="error_forbidden">Akses ditolak oleh platform (403). Coba perbarui mesin di menu Tentang.</string>
+    <string name="error_unsupported_url">Tautan tidak didukung oleh mesin unduh.</string>
+    <string name="error_timeout">Koneksi habis waktu. Periksa jaringan lalu coba lagi.</string>
+    <string name="error_youtube_check">YouTube meminta verifikasi. Coba lagi beberapa saat atau perbarui mesin di menu Tentang.</string>
+    <string name="error_update_hint">Jika masalah berlanjut, perbarui mesin unduh di menu Tentang.</string>
+    <string name="error_file_access">File tidak dapat dibuka. Coba hapus dan unduh ulang.</string>
+
+    <string name="cd_app_logo">Logo UniDown</string>
+    <string name="cd_platform_youtube">YouTube</string>
+    <string name="cd_platform_tiktok">TikTok</string>
+    <string name="cd_platform_instagram">Instagram</string>
+    <string name="cd_link">Tautan</string>
+    <string name="cd_paste">Tempel tautan</string>
+    <string name="cd_download">Unduh</string>
+    <string name="cd_cancel">Batalkan unduhan</string>
+    <string name="cd_more">Opsi lainnya</string>
+    <string name="cd_thumbnail">Thumbnail media</string>
+    <string name="cd_engine_status">Status mesin unduh</string>
+    <string name="cd_nav_download">Menu unduh</string>
+    <string name="cd_nav_recent">Menu riwayat</string>
+    <string name="cd_nav_about">Menu tentang</string>
+    <string name="cd_clear_history">Hapus semua riwayat</string>
+    <string name="cd_refresh">Muat ulang</string>
+</resources>
