@@ -188,7 +188,7 @@ class DownloadFragment : Fragment() {
             setTextColor(
                 ContextCompat.getColor(context, if (selected) R.color.accent else R.color.text_secondary)
             )
-            backgroundResource(
+            setBackgroundResource(
                 if (selected) R.drawable.bg_chip_selected else R.drawable.bg_chip
             )
             setPadding(dp(16), dp(9), dp(16), dp(9))
